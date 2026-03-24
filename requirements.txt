@@ -1,0 +1,9 @@
+# --- Backend ---
+fastapi
+uvicorn
+motor
+pydantic
+
+# --- Frontend ---
+streamlit
+requests
